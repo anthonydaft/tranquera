@@ -1,0 +1,9 @@
+*.bat text eol=crlf
+*.frm text eol=crlf
+*.bas text eol=crlf
+*.cls text eol=crlf
+*.frx binary
+*.jar binary
+*.exe binary
+*.xlsm binary
+*.ico binary

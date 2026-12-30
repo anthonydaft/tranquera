@@ -1,0 +1,12 @@
+# Compilacion
+build/
+dist/
+nbproject/private/
+
+# Datos y claves de cada playa: nunca se suben
+data/*
+!data/.mantener
+reportes/
+sqlserver.properties
+excel/ultimo_reporte.txt
+~$*

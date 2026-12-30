@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Proyecto de NetBeans: "Tranquera".
+  NetBeans genera nbproject/build-impl.xml automaticamente al abrir el proyecto.
+
+  Al hacer "Clean and Build" (Shift+F11), el .jar nuevo se copia a la carpeta
+  principal, asi Tranquera.exe ejecuta siempre la ultima version.
+-->
+<project name="Tranquera" default="default" basedir=".">
+    <description>Tranquera, sistema para playas de estacionamiento.</description>
+    <import file="nbproject/build-impl.xml"/>
+
+    <target name="-post-jar">
+        <copy file="${dist.jar}" tofile="${basedir}/Tranquera.jar" overwrite="true"/>
+        <echo message="Tranquera.jar actualizado en la carpeta principal (lo usa Tranquera.exe)."/>
+    </target>
+</project>
