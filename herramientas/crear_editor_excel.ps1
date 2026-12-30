@@ -1,4 +1,6 @@
-﻿# =====================================================================
+﻿# Copyright (C) 2026 Flores Saenz Sara Salome y Salazar Avila Javier Anthony
+# SPDX-License-Identifier: AGPL-3.0-only
+# =====================================================================
 #  Crea excel\EditorReportes.xlsm (libro con el formulario VBA frmEditor)
 #  a partir del codigo de herramientas\vba_src\*.vba
 #

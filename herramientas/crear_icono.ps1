@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Flores Saenz Sara Salome y Salazar Avila Javier Anthony
+# SPDX-License-Identifier: AGPL-3.0-only
 # Dibuja el icono del programa (una "P" blanca sobre azul) y lo guarda como herramientas\playa.ico
 # Uso: powershell -ExecutionPolicy Bypass -File herramientas\crear_icono.ps1
 Add-Type -AssemblyName System.Drawing

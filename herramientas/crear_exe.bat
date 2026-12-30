@@ -1,4 +1,6 @@
 @echo off
+REM Copyright (C) 2026 Flores Saenz Sara Salome y Salazar Avila Javier Anthony
+REM SPDX-License-Identifier: AGPL-3.0-only
 REM Crea Tranquera.exe (el lanzador con icono) en la carpeta principal.
 REM Usa el compilador de C# que trae Windows (.NET Framework 4), no hay que instalar nada.
 REM Solo hace falta volver a ejecutarlo si se modifica herramientas\Lanzador.cs o el icono.

@@ -1,4 +1,6 @@
 @echo off
+REM Copyright (C) 2026 Flores Saenz Sara Salome y Salazar Avila Javier Anthony
+REM SPDX-License-Identifier: AGPL-3.0-only
 REM Compila el proyecto SIN NetBeans y genera Tranquera.jar (requiere JDK 11 o superior).
 REM En NetBeans basta con "Clean and Build" (Shift+F11): hace lo mismo.
 cd /d "%~dp0"

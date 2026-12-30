@@ -13,6 +13,8 @@ Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = False
+' Copyright (C) 2026 Flores Saenz Sara Salome y Salazar Avila Javier Anthony
+' SPDX-License-Identifier: AGPL-3.0-only
 Option Explicit
 ' =====================================================================
 '  frmEditor - formulario para editar la tabla tblDetalle de un reporte.

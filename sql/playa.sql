@@ -1,3 +1,5 @@
+-- Copyright (C) 2026 Flores Saenz Sara Salome y Salazar Avila Javier Anthony
+-- SPDX-License-Identifier: AGPL-3.0-only
 -- Tranquera, sistema para playas de estacionamiento - MySQL 8
 CREATE DATABASE IF NOT EXISTS playa CHARACTER SET utf8mb4;
 USE playa;

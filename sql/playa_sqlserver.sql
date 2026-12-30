@@ -1,3 +1,5 @@
+-- Copyright (C) 2026 Flores Saenz Sara Salome y Salazar Avila Javier Anthony
+-- SPDX-License-Identifier: AGPL-3.0-only
 -- =====================================================================
 --  Tranquera, sistema para playas de estacionamiento - Microsoft SQL Server
 --  (Express, Developer o Standard; 2016 o superior)
