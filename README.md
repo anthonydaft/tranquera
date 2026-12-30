@@ -1,5 +1,11 @@
 # Tranquera · Sistema para playas de estacionamiento (Java)
 
+## Video de demostración
+
+[![Ver el video de demostración](https://img.youtube.com/vi/8YEupzC8xfE/hqdefault.jpg)](https://youtu.be/8YEupzC8xfE)
+
+[Ver en YouTube](https://youtu.be/8YEupzC8xfE) (5 minutos). Se grabó cuando el programa todavía se llamaba "Playa Santa Rosa".
+
 ## Abrir el programa
 
 Doble clic en **`Tranquera.exe`** (busca Java solo y abre el programa sin ventana negra).
