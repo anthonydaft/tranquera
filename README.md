@@ -1,5 +1,14 @@
 # Tranquera · Sistema para playas de estacionamiento (Java)
 
+## Licencias
+
+| Componente | Licencia | Autores |
+|---|---|---|
+| **Tranquera** | [GNU AGPL 3.0](LICENSE) | Flores Saenz Sara Salome y Salazar Avila Javier Anthony |
+| **[Microsoft JDBC Driver for SQL Server](https://github.com/microsoft/mssql-jdbc)** 12.8.1 (`lib/mssql-jdbc.jar`) | [MIT](lib/LICENCIA-mssql-jdbc.txt) | Copyright (c) Microsoft Corporation |
+
+Tranquera usa el driver JDBC de Microsoft, sin modificarlo, para conectarse a SQL Server.
+
 ## Video de demostración
 
 [![Ver el video de demostración](https://img.youtube.com/vi/8YEupzC8xfE/hqdefault.jpg)](https://youtu.be/8YEupzC8xfE)
@@ -159,5 +168,3 @@ modificarlo y venderlo; si distribuye una copia, o si ofrece una versión modifi
 también su código con esta misma licencia. Se ofrece **sin ninguna garantía**.
 
 Para usarlo con otras condiciones (licencia comercial), contacte a los autores.
-
-Incluye el driver de Microsoft para SQL Server (`lib\mssql-jdbc.jar`), con licencia MIT: ver `lib\LICENCIA-mssql-jdbc.txt`.
